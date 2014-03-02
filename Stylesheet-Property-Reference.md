@@ -1,4 +1,3 @@
-
 ### Table of Contents
 [Property Value Types and Formats](#PropertyValueTypes)  
 [Property Parameters](#Parameters)  
@@ -34,6 +33,11 @@ Integer or floating point number.
 
 ###<a name="UIFont">UIFont</a>
 * `font-name size`, for example: `HelveticaNeue-Medium 14`
+
+Also, the following functions can be applied to fonts, to produce a new font value
+* `bigger(font, sizeIncrement)`
+* `smaller(font, sizeDecrement)`
+* `fontWithSize(font, size)`
 
 ###<a name="UIColor">UIColor</a>
 * `rgb(r, g, b)` - example: `rgb(255, 128, 0)`
