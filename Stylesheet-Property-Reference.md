@@ -4,7 +4,7 @@
 * [Property Reference](#Properties)  
   1. [UIView](#UIView)
   * [UIActivityIndicatorView](#UIActivityIndicatorView)
-  * [UIActivityIndicatorView](#UIBarButtonItem)
+  * [UIBarButtonItem](#UIBarButtonItem)
   * [UIButton](#UIButton) 
   * [UICollectionView](#UICollectionView) 
   * [UIControl](#UIControl) 
@@ -38,7 +38,7 @@
 Property dependent, but always a expressed as a string on the form `enumValue` (i.e. no quotes).
 
 ###<a name="Number">Number</a>
-Integer or floating point number.
+Integer or floating point number, i.e. `42` or `2.0`.
 
 ###<a name="UIEdgeInsets">UIEdgeInsets</a>
 * `insets(top, left, bottom, right)`
@@ -154,6 +154,8 @@ Some properties support specifying a set of parameters (or conditions) after the
 
 ##<a name="Properties">Property Reference</a>
 
+Below is a listing of all supported properties, listed under the UIKit class they belong to. 
+
 ###<a name="UIView">UIView</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
@@ -188,7 +190,7 @@ activityIndicatorViewStyle | [`Enum`](#Enum) | white, whiteLarge, gray |
 color | [`UIColor`](#UIColor) |  | 
 hidesWhenStopped | [`Boolean`](#Boolean) |  | 
 
-###<a name="UIActivityIndicatorView">UIBarButtonItem</a>
+###<a name="UIBarButtonItem">UIBarButtonItem</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backButtonBackgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics)
