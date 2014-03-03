@@ -1,8 +1,31 @@
 ### Table of Contents
-[Property Value Types and Formats](#PropertyValueTypes)  
-[Property Parameters](#Parameters)  
-[Property Reference](#Properties)  
-
+1. [Property Value Types and Formats](#PropertyValueTypes)  
+* [Property Parameters](#Parameters)  
+* [Property Reference](#Properties)  
+  1. [UIView](#UIView)
+  * [UIActivityIndicatorView](#UIActivityIndicatorView)
+  * [UIActivityIndicatorView](#UIBarButtonItem)
+  * [UIButton](#UIButton) 
+  * [UICollectionView](#UICollectionView) 
+  * [UIControl](#UIControl) 
+  * [UIImageView](#UIImageView) 
+  * [UILabel](#UILabel) 
+  * [UINavigationBar](#UINavigationBar) 
+  * [UIProgressView](#UIProgressView) 
+  * [UIScrollView](#UIScrollView) 
+  * [UISearchBar](#UISearchBar) 
+  * [UISegmentedControl](#UISegmentedControl) 
+  * [UISlider](#UISlider) 
+  * [UIStepper](#UIStepper) 
+  * [UISwitch](#UISwitch) 
+  * [UITabBar](#UITabBar) 
+  * [UITabBarItem](#UITabBarItem) 
+  * [UITableView](#UITableView) 
+  * [UITableViewCell](#UITableViewCell) 
+  * [UITextField](#UITextField) 
+  * [UITextView](#UITextView) 
+  * [UIToolbar](#UIToolbar) 
+  * [UIWebView](#UIWebView) 
 
 
 ##<a name="PropertyValueTypes">Property Value Types and Formats</a>
@@ -131,7 +154,7 @@ Some properties support specifying a set of parameters (or conditions) after the
 
 ##<a name="Properties">Property Reference</a>
 
-###UIView 
+###<a name="UIView">UIView</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 alpha | [`Number`](#Number) |  | 
@@ -158,14 +181,14 @@ tintColor | [`UIColor`](#UIColor) |  |
 transform | [`CGAffineTransform`](#CGAffineTransform) |  | 
 userInteractionEnabled | [`Boolean`](#Boolean) |  | 
 
-###UIActivityIndicatorView 
+###<a name="UIActivityIndicatorView">UIActivityIndicatorView</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 activityIndicatorViewStyle | [`Enum`](#Enum) | white, whiteLarge, gray | 
 color | [`UIColor`](#UIColor) |  | 
 hidesWhenStopped | [`Boolean`](#Boolean) |  | 
 
-###UIBarButtonItem 
+###<a name="UIActivityIndicatorView">UIBarButtonItem</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backButtonBackgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics)
@@ -187,7 +210,7 @@ title | [`NSString`](#NSString) |  |
 titlePositionAdjustment | [`UIOffset`](#UIOffset) |  | [`UIBarMetrics`](#BarMetrics)
 width | [`Number`](#Number) |  | 
 
-###UIButton 
+###<a name="UIButton">UIButton</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 adjustsImageWhenDisabled | [`Boolean`](#Boolean) |  | 
@@ -203,13 +226,13 @@ titleColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 titleEdgeInsets | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 titleShadowColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 
-###UICollectionView 
+###<a name="UICollectionView">UICollectionView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsMultipleSelection | [`Boolean`](#Boolean) |  | 
 allowsSelection | [`Boolean`](#Boolean) |  | 
 
-###UIControl 
+###<a name="UIControl">UIControl</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 contentHorizontalAlignment | [`Enum`](#Enum) | left, fill, right, center | 
@@ -218,13 +241,13 @@ enabled | [`Boolean`](#Boolean) |  |
 highlighted | [`Boolean`](#Boolean) |  | 
 selected | [`Boolean`](#Boolean) |  | 
 
-###UIImageView 
+###<a name="UIImageView">UIImageView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 highlightedImage | [`UIImage`](#UIImage) |  | 
 image | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
 
-###UILabel 
+###<a name="UILabel">UILabel</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 adjustsFontSizeToFitWidth | [`Boolean`](#Boolean) |  | 
@@ -242,7 +265,7 @@ text | [`NSString`](#NSString) |  |
 textAlignment | [`Enum`](#Enum) | left, right, center | 
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 
-###UINavigationBar 
+###<a name="UINavigationBar">UINavigationBar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backIndicatorImage | [`UIImage`](#UIImage) |  | 
@@ -257,7 +280,7 @@ shadowOffset | [`UIOffset`](#UIOffset) |  | [`UIControlState`](#ControlState)
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 translucent | [`Boolean`](#Boolean) |  | 
 
-###UIProgressView 
+###<a name="UIProgressView">UIProgressView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 progressImage | [`UIImage`](#UIImage) |  | 
@@ -266,7 +289,7 @@ progressViewStyle | [`Enum`](#Enum) | bar, default |
 trackImage | [`UIImage`](#UIImage) |  | 
 trackTintColor | [`UIColor`](#UIColor) |  | 
 
-###UIScrollView 
+###<a name="UIScrollView">UIScrollView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 alwaysBounceHorizontal | [`Boolean`](#Boolean) |  | 
@@ -291,7 +314,7 @@ scrollsToTop | [`Boolean`](#Boolean) |  |
 showsHorizontalScrollIndicator | [`Boolean`](#Boolean) |  | 
 showsVerticalScrollIndicator | [`Boolean`](#Boolean) |  | 
 
-###UISearchBar 
+###<a name="UISearchBar">UISearchBar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 autocapitalizationType | [`Boolean`](#Boolean) |  | 
@@ -324,7 +347,7 @@ spellCheckingType | [`Enum`](#Enum) | no, default, yes |
 text | [`NSString`](#NSString) |  | 
 translucent | [`Boolean`](#Boolean) |  | 
 
-###UISegmentedControl 
+###<a name="UISegmentedControl">UISegmentedControl</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 apportionsSegmentWidthsByContent | [`Boolean`](#Boolean) |  | 
@@ -336,7 +359,7 @@ shadowColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 shadowOffset | [`UIOffset`](#UIOffset) |  | [`UIControlState`](#ControlState)
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 
-###UISlider 
+###<a name="UISlider">UISlider</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 maximumTrackImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
@@ -348,7 +371,7 @@ minimumValueImage | [`UIImage`](#UIImage) |  |
 thumbImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
 thumbTintColor | [`UIColor`](#UIColor) |  | 
 
-###UIStepper 
+###<a name="UIStepper">UIStepper</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 autorepeat | [`Boolean`](#Boolean) |  | 
@@ -362,7 +385,7 @@ minimumValue | [`Number`](#Number) |  |
 stepValue | [`Number`](#Number) |  | 
 wraps | [`Boolean`](#Boolean) |  | 
 
-###UISwitch 
+###<a name="UISwitch">UISwitch</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 offImage | [`UIImage`](#UIImage) |  | 
@@ -370,7 +393,7 @@ onImage | [`UIImage`](#UIImage) |  |
 onTintColor | [`UIColor`](#UIColor) |  | 
 thumbTintColor | [`UIColor`](#UIColor) |  | 
 
-###UITabBar 
+###<a name="UITabBar">UITabBar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
@@ -384,13 +407,13 @@ selectionIndicatorImage | [`UIImage`](#UIImage) |  |
 shadowImage | [`UIImage`](#UIImage) |  | [`UIBarMetrics`](#BarMetrics)
 translucent | [`Boolean`](#Boolean) |  | 
 
-###UITabBarItem 
+###<a name="UITabBarItem">UITabBarItem</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 selectedImage | [`UIImage`](#UIImage) |  | 
 titlePositionAdjustment | [`UIOffset`](#UIOffset) |  | [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
 
-###UITableView 
+###<a name="UITableView">UITableView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsMultipleSelection | [`Boolean`](#Boolean) |  | 
@@ -411,7 +434,7 @@ separatorColor | [`UIColor`](#UIColor) |  |
 separatorInset | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 separatorStyle | [`Enum`](#Enum) | none, singleLine, singleLineEtched | 
 
-###UITableViewCell 
+###<a name="UITableViewCell">UITableViewCell</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 accessoryType | [`Enum`](#Enum) | none, detailButton, disclosureIndicator, disclosureButton, checkmark | 
@@ -426,7 +449,7 @@ separatorInset | [`UIEdgeInsets`](#UIEdgeInsets) |  |
 shouldIndentWhileEditing | [`Boolean`](#Boolean) |  | 
 showsReorderControl | [`Boolean`](#Boolean) |  | 
 
-###UITextField 
+###<a name="UITextField">UITextField</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 adjustsFontSizeToFitWidth | [`Boolean`](#Boolean) |  | 
@@ -451,7 +474,7 @@ text | [`NSString`](#NSString) |  |
 textAlignment | [`Enum`](#Enum) | left, right, center | 
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 
-###UITextView 
+###<a name="UITextView">UITextView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsEditingTextAttributes | [`Boolean`](#Boolean) |  | 
@@ -474,7 +497,7 @@ textAlignment | [`Enum`](#Enum) | left, right, center |
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 textContainerInset | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 
-###UIToolbar 
+###<a name="UIToolbar">UIToolbar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
@@ -483,7 +506,7 @@ barTintColor | [`UIColor`](#UIColor) |  |
 shadowImage | [`UIImage`](#UIImage) |  | [`UIBarPosition`](#BarPosition)
 translucent | [`Boolean`](#Boolean) |  | 
 
-###UIWebView 
+###<a name="UIWebView">UIWebView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsInlineMediaPlayback | [`Boolean`](#Boolean) |  | 
