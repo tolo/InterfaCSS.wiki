@@ -78,6 +78,8 @@ Furthermore, the following functions can be applied to colors, to produce new co
 * `fadeout(color, percent)`
 * `gradient(fromColor, toColor)`
 
+Color functions (except gradient) can also be nested, for instance: `fadeout(darken(yellow, 20%), 50%)`
+
 ###<a name="CGColor">CGColor</a>
 Same as [`UIColor`](#UIColor).
 
