@@ -174,10 +174,10 @@ contentScaleFactor | [`Number`](#Number) |  |
 exclusiveTouch | [`Boolean`](#Boolean) |  | 
 frame | [`CGRect`](#CGRect) |  | 
 hidden | [`Boolean`](#Boolean) |  | 
-layer.anchorPoint | [`CGPoint`](#CGPoint) |  | 
-layer.borderColor | [`CGColor`](#CGColor) |  | 
-layer.borderWidth | [`Number`](#Number) |  | 
-layer.cornerRadius | [`Number`](#Number) |  | 
+(*layer.*)anchorPoint | [`CGPoint`](#CGPoint) |  | 
+(*layer.*)borderColor | [`CGColor`](#CGColor) |  | 
+(*layer.*)borderWidth | [`Number`](#Number) |  | 
+(*layer.*)cornerRadius | [`Number`](#Number) |  | 
 multipleTouchEnabled | [`Boolean`](#Boolean) |  | 
 opaque | [`Boolean`](#Boolean) |  | 
 tintAdjustmentMode | [`Enum`](#Enum) | normal, dimmed, automatic | 
