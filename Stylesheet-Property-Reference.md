@@ -85,11 +85,12 @@ Same as [`UIColor`](#UIColor).
 
 ###<a name="CGRect">CGRect</a>
 * `rect(x, y, width, height)` - creates a CGRect with absolute point values
-* `size(width, height)` - absolute point values or parent relative (percentage) values
+* `size(width, height)` - absolute point values or parent relative (percentage) values. Relative values can either be percentage values like `50%` or the keyword `auto`. The auto keyword is only useful if insets are specified along with the size, for instance: `size(50%, auto).left(5%).right(50)`. When auto is used, InterfaCSS makes sure that the sum of width/height and insets always adds up to the width/height of the parent.
   * `.top(inset)` - absolute point value or parent relative (percentage) value
   * `.left(inset)` - absolute point value or parent relative (percentage) value
   * `.bottom(inset)` - absolute point value or parent relative (percentage) value
   * `.right(inset)` - absolute point value or parent relative (percentage) value
+  * `.insets(top, left, bottom, right)` - absolute point value or parent relative (percentage) values
 * `parent` - creates a CGRect with the bounds of the parent view
 * `parent(xInset, yInset)` - creates a CGRect using the bounds of the parent view and with the specified insets applied (using `CGRectInset`)
 * `window` - creates a CGRect with the bounds of the main window
