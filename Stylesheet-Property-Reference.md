@@ -35,7 +35,7 @@
 * See `-[NSString boolValue]` for more supported values
 
 ###<a name="Enum">Enum</a>
-Property dependent, but always a expressed as a string on the form `enumValue` (i.e. no quotes). **Beginning with version 0.9.5, full UIKit enum names are also supported (i.e. `UIViewAutoresizingFlexibleWidth`)**.
+Property dependent, but always a expressed as a string on the form `enumValue` (i.e. no quotes). *Beginning with version 0.9.5, full UIKit enum names are also supported (i.e. `UIViewAutoresizingFlexibleWidth`)*.
 
 ###<a name="Number">Number</a>
 Integer or floating point number, i.e. `42` or `2.0`.
