@@ -259,7 +259,7 @@ adjustsFontSizeToFitWidth | [`Boolean`](#Boolean) |  |
 baselineAdjustment | [`Enum`](#Enum) | none, alignBaselines, alignCenters | 
 font | [`UIFont`](#UIFont) |  | [`UIControlState`](#ControlState)
 highlightedTextColor | [`UIColor`](#UIColor) |  | 
-lineBreakMode | [`Enum`](#Enum) | truncateTail, clip, truncateMiddle, wordWrap, charWrap, truncateHead | 
+lineBreakMode | [`Enum`](#Enum) | wordWrapping, charWrapping, clipping, truncatingHead, truncatingTail, truncatingMiddle | 
 minimumFontSize | [`Number`](#Number) |  | 
 minimumScaleFactor | [`Number`](#Number) |  | 
 numberOfLines | [`Number`](#Number) |  | 
