@@ -30,6 +30,8 @@
 
 ##<a name="PropertyValueTypes">Property Value Types and Formats</a>
 
+As of version 0.9.10, the keyword `current` can be used as a value for any property to instruct InterfaCSS to forgo setting that property. This can for instance be useful to prevent overwriting of a property value when the value has been modified in code, or in case the default value of the property is desired.
+
 ###<a name="Boolean">Boolean</a>
 * `YES` or `NO`
 * See `-[NSString boolValue]` for more supported values
