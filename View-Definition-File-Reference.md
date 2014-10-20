@@ -1,4 +1,4 @@
-Comming soon. Here is an example for now: 
+More documentation coming soon. Here is an example for now: 
 
     <?xml version="1.0" encoding="UTF-8"?>
     <view class="prototypeExampleMainView">
