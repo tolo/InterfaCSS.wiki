@@ -120,6 +120,31 @@ Same as [`UIColor`](#UIColor).
 * `'A String'`
 * `AString`
 
+###<a name="NSAttributedString">NSAttributedString</a>
+Attributed strings are specified on the form 
+
+```"substring1" (attribute: value, ...) "substring2" (attribute: value, ...) ...```
+ 
+The following attributes may be specified for attributed strings:
+
+* [`font`](#UIFont) - `NSFontAttributeName`
+* [`backgroundColor`](#UIColor) - `NSBackgroundColorAttributeName`
+* [`foregroundColor` or `color`](#UIColor) - `NSForegroundColorAttributeName`
+* [`ligature`](#Number) - `NSLigatureAttributeName`
+* [`kern`](#Number) - `NSKernAttributeName`
+* [`strikethroughStyle`](#Number) - `NSStrikethroughStyleAttributeName`
+* [`underlineStyle`](#Number) - `NSUnderlineStyleAttributeName`
+* [`strokeColor`](#UIColor) - `NSStrokeColorAttributeName`
+* [`strokeWidth`](#Number) - `NSStrokeWidthAttributeName`
+* [`baselineOffset`](#Number) - `NSBaselineOffsetAttributeName`
+* [`underlineColor`](#UIColor) - `NSUnderlineColorAttributeName`
+* [`strikethroughColor`](#UIColor) - `NSStrikethroughColorAttributeName`
+* [`obliqueness`](#Number) - `NSObliquenessAttributeName`
+* [`expansion`](#Number) - `NSExpansionAttributeName` 
+
+Example: 
+`attributedText: "hello" (font: HelveticaNeue-Medium 12, color: orange, baselineOffset: 10) " world" (font: HelveticaNeue-Medium 12, color: orange, baselineOffset: 10);`
+
 
 ##<a name="Parameters">Property Parameters</a>
 Some properties support specifying a set of parameters (or conditions) after the property name. These parameters are always expressed as enumeration values, see each property for supported types. Below is a reference of the supported parameter types and possible values 
@@ -222,6 +247,7 @@ Class | Type | Enum values | Parameter values
 --- | --- | --- | ---
 adjustsImageWhenDisabled | [`Boolean`](#Boolean) |  | 
 adjustsImageWhenHighlighted | [`Boolean`](#Boolean) |  | 
+attributedTitle | [`NSAttributedString`](#NSAttributedString) |  | 
 backgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
 contentEdgeInsets | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 image | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
@@ -258,6 +284,7 @@ image | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 adjustsFontSizeToFitWidth | [`Boolean`](#Boolean) |  | 
+attributedText | [`NSAttributedString`](#NSAttributedString) |  | 
 baselineAdjustment | [`Enum`](#Enum) | none, alignBaselines, alignCenters | 
 font | [`UIFont`](#UIFont) |  | [`UIControlState`](#ControlState)
 highlightedTextColor | [`UIColor`](#UIColor) |  | 
@@ -462,6 +489,7 @@ Class | Type | Enum values | Parameter values
 adjustsFontSizeToFitWidth | [`Boolean`](#Boolean) |  | 
 autocapitalizationType | [`Boolean`](#Boolean) |  | 
 autocorrectionType | [`Enum`](#Enum) | no, default, yes | 
+attributedText | [`NSAttributedString`](#NSAttributedString) |  | 
 background | [`UIImage`](#UIImage) |  | 
 borderStyle | [`Enum`](#Enum) | roundedRect, none, bezel, line | 
 clearsOnBeginEditing | [`Boolean`](#Boolean) |  | 
@@ -487,6 +515,7 @@ Class | Type | Enum values | Parameter values
 allowsEditingTextAttributes | [`Boolean`](#Boolean) |  | 
 autocapitalizationType | [`Boolean`](#Boolean) |  | 
 autocorrectionType | [`Enum`](#Enum) | no, default, yes | 
+attributedText | [`NSAttributedString`](#NSAttributedString) |  | 
 clearsOnInsertion | [`Boolean`](#Boolean) |  | 
 dataDetectorTypes | [`Enum`](#Enum) | all, none, calendarEvent, link, address, phoneNumber | 
 editable | [`Boolean`](#Boolean) |  | 
