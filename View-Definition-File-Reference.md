@@ -1,4 +1,18 @@
-More documentation coming soon. Here is an example for now: 
+## Element names (TODO)
+The element name specifies the view class to use.
+
+## Attributes (TODO)
+* `id`
+* `class` - style class
+* `property`
+* `prototype`
+* `prototypeScope` - parent or global
+* `addSubview` - add as subview (YES/NO)
+* `implementation` - custom implementation class name
+* `layoutClass` - UICollectionViewLayout class name
+
+
+## Example: 
 
     <?xml version="1.0" encoding="UTF-8"?>
     <view class="prototypeExampleMainView">
@@ -7,7 +21,7 @@ More documentation coming soon. Here is an example for now:
         
         <tableview property="tableView" class="prototypeExampleTable">
             <!-- Example on how you can create a prototype UITableViewCell: -->
-            <PrototypeExampleCell prototype="prototypeExampleCell" class="prototypeExampleCell">
+            <tableViewCell prototype="prototypeExampleCell" class="prototypeExampleCell" impl="PrototypeExampleCell">
                 <label property="label1" class="prototypeExampleCellLabel1"/>
                 <label property="label2" class="prototypeExampleCellLabel2"/>
                 <label property="label3" class="prototypeExampleCellLabel3"/>
@@ -15,7 +29,7 @@ More documentation coming soon. Here is an example for now:
                 <!-- Example on how you can directly set the backgroundView and selectedBackgroundView properties of a UITableViewCell: -->
                 <view property="backgroundView" class="cellBackgroundView" add="NO"/>
                 <view property="selectedBackgroundView" class="cellBackgroundViewSelected" add="NO"/>
-            </PrototypeExampleCell>
+            </tableViewCell>
         </tableview>
         
     </view>
