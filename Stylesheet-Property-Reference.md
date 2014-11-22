@@ -264,6 +264,7 @@ Class | Type | Enum values | Parameter values
 --- | --- | --- | ---
 allowsMultipleSelection | [`Boolean`](#Boolean) |  | 
 allowsSelection | [`Boolean`](#Boolean) |  | 
+*nested flow layout properties*  | *TODO* |  | 
 
 ###<a name="UIControl">UIControl</a> 
 Class | Type | Enum values | Parameter values 
