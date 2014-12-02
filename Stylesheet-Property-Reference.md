@@ -123,7 +123,7 @@ Same as [`UIColor`](#UIColor).
 ###<a name="NSAttributedString">NSAttributedString</a>
 Attributed strings are specified on the form 
 
-```"substring1" (attribute: value, ...) "substring2" (attribute: value, ...) ...```
+```"substring1" (attribute: value, ...), "substring2" (attribute: value, ...), ...```
  
 The following attributes may be specified for attributed strings:
 
