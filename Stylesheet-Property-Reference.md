@@ -87,16 +87,16 @@ Same as [`UIColor`](#UIColor).
 
 ###<a name="CGRect">CGRect</a>
 
-#### Fixed values:
+#### Fixed values
 `rect(x, y, width, height)` - creates a CGRect with absolute point values
 
-#### Simple parent/window insets:
+#### Simple parent/window insets
 * `parent` - creates a CGRect with the bounds of the parent view
 * `parent(xInset, yInset)` - creates a CGRect using the bounds of the parent view and with the specified insets applied (using `CGRectInset`)
 * `window` - creates a CGRect with the bounds of the main window
 * `window(xInset, yInset)` - creates a CGRect using the bounds of the main window and with the specified insets applied (using `CGRectInset`)
 
-#### Parent-relative sizing with insets
+#### Parent-relative sizing and insets
 `size(width, height)` - creates a CGRect with width/height in absolute point values or parent relative values. Relative values can either be percentage values like `50%` or the keyword `auto`. The auto keyword is only useful if insets are specified along with the size, for instance: `size(auto, 50%).left(5%).right(50)`. When auto is used, InterfaCSS makes sure that the sum of width/height and insets always adds up to the width/height of the parent. The auto keyword can also be used for insets, for instance to achieve horizontal or vertical centering, e.g: `size(100, 100).left(auto).right(auto)`. 
 
 Insets are specified like this:
