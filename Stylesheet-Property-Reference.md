@@ -39,8 +39,8 @@ As of version 0.9.10, the keyword `current` can be used as a value for any prope
 ###<a name="Enum">Enum</a>
 Property dependent, but always a expressed as a string on the form `enumValue` (i.e. no quotes). **Note:** *Beginning with version 0.9.5, full UIKit enum names are also supported (i.e. `UIViewAutoresizingFlexibleWidth` etc)*.
 
-###<a name="Number">Number</a>
-Integer or floating point number, i.e. `42` or `2.0`.
+###<a name="Layout">Layout</a>
+Coming soon, probably on a wiki page all of its own...
 
 ###<a name="UIEdgeInsets">UIEdgeInsets</a>
 * `insets(top, left, bottom, right)`
@@ -216,6 +216,7 @@ hidden | [`Boolean`](#Boolean) |  |
 (*layer.*)borderColor | [`CGColor`](#CGColor) |  | 
 (*layer.*)borderWidth | [`Number`](#Number) |  | 
 (*layer.*)cornerRadius | [`Number`](#Number) |  | 
+layout | [`Layout`](#Layout) |  | 
 multipleTouchEnabled | [`Boolean`](#Boolean) |  | 
 opaque | [`Boolean`](#Boolean) |  | 
 tintAdjustmentMode | [`Enum`](#Enum) | normal, dimmed, automatic | 
