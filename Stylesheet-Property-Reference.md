@@ -41,7 +41,7 @@ As of version 0.9.10, the keyword `current` can be used as a value for any prope
 Property dependent, but always a expressed as a string on the form `enumValue` (i.e. no quotes). **Note:** *Beginning with version 0.9.5, full UIKit enum names are also supported (i.e. `UIViewAutoresizingFlexibleWidth` etc)*.
 
 ###<a name="Layout">Layout</a>
-Coming soon, probably on a wiki page all of its own...
+See [ISSLayout Reference](https://github.com/tolo/InterfaCSS/wiki/ISSLayout-Reference).
 
 ###<a name="UIEdgeInsets">UIEdgeInsets</a>
 * `insets(top, left, bottom, right)`
