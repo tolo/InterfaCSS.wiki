@@ -1,6 +1,7 @@
 ### Table of Contents
 1. [Property Value Types and Formats](#PropertyValueTypes)  
 * [Property Parameters](#Parameters)  
+* [Pseudo Classes](#PseudoClasses)  
 * [Property Reference](#Properties)  
   1. [UIView](#UIView)
   * [UIActivityIndicatorView](#UIActivityIndicatorView)
@@ -191,6 +192,44 @@ Some properties support specifying a set of parameters (or conditions) after the
   * **iconClear** : `UISearchBarIconClear`
   * **iconResultsList** : `UISearchBarIconResultsList`
   * **iconSearch** : `UISearchBarIconSearch`
+
+
+##<a name="PseudoClasses">Pseudo classes</a>
+The following size classes may be used in style declarations, to impose conditions on when a specific style is active or not:
+
+### Interface orientation
+* landscape
+* landscapeLeft
+* landscapeRight
+* portrait
+* portraitUpright
+* portraitUpsideDown
+
+### Traits / size classes
+* pad
+* phone
+* regularWidth
+* compactWidth
+* regularHeight
+* compactHeight
+
+### UI element state
+* enabled
+* disabled
+
+### Structural
+* nthchild
+* nthlastchild
+* onlychild
+* firstchild
+* lastchild
+* nthoftype
+* nthlastoftype
+* onlyoftype
+* firstoftype
+* lastoftype
+* empty
+
 
 ##<a name="Properties">Property Reference</a>
 
