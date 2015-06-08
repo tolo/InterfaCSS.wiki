@@ -520,6 +520,8 @@ sectionIndexTrackingBackgroundColor | [`UIColor`](#UIColor) |  |
 separatorColor | [`UIColor`](#UIColor) |  | 
 separatorInset | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 separatorStyle | [`Enum`](#Enum) | none, singleLine, singleLineEtched | 
+*tableHeaderView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
+*tableFooterView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 
 ###<a name="UITableViewCell">UITableViewCell</a> 
 Class | Type | Enum values | Parameter values 
@@ -537,9 +539,11 @@ shouldIndentWhileEditing | [`Boolean`](#Boolean) |  |
 showsReorderControl | [`Boolean`](#Boolean) |  | 
 *backgroundView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 *contentView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
+*detailTextLabel* <sup>[*](#footnote-*)</sup> | [`UILabel`](#UILabel) |  | 
 *imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
 *multipleSelectionBackgroundView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 *selectedBackgroundView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
+*textLabel* <sup>[*](#footnote-*)</sup> | [`UILabel`](#UILabel) |  | 
 
 ###<a name="UITextField">UITextField</a> 
 Class | Type | Enum values | Parameter values 
@@ -566,6 +570,8 @@ spellCheckingType | [`Enum`](#Enum) | no, default, yes |
 text | [`NSString`](#NSString) |  | 
 textAlignment | [`Enum`](#Enum) | left, right, center | 
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
+*inputAccessoryView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
+*inputView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 
 ###<a name="UITextView">UITextView</a> 
 Class | Type | Enum values | Parameter values 
@@ -590,6 +596,8 @@ text | [`NSString`](#NSString) |  |
 textAlignment | [`Enum`](#Enum) | left, right, center | 
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 textContainerInset | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
+*inputAccessoryView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
+*inputView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 
 ###<a name="UIToolbar">UIToolbar</a> 
 Class | Type | Enum values | Parameter values 
