@@ -258,6 +258,7 @@ hidden | [`Boolean`](#Boolean) |  |
 (*layer.*)borderWidth | [`Number`](#Number) |  | 
 (*layer.*)cornerRadius | [`Number`](#Number) |  | 
 layout | [`Layout`](#Layout) |  | 
+layoutMargins | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 multipleTouchEnabled | [`Boolean`](#Boolean) |  | 
 opaque | [`Boolean`](#Boolean) |  | 
 tintAdjustmentMode | [`Enum`](#Enum) | normal, dimmed, automatic | 
