@@ -535,9 +535,11 @@ selectionStyle | [`Enum`](#Enum) | gray, none, default, blue |
 separatorInset | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 shouldIndentWhileEditing | [`Boolean`](#Boolean) |  | 
 showsReorderControl | [`Boolean`](#Boolean) |  | 
+*backgroundView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
+*contentView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 *imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
-*imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
-*imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
+*multipleSelectionBackgroundView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
+*selectedBackgroundView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 
 ###<a name="UITextField">UITextField</a> 
 Class | Type | Enum values | Parameter values 
