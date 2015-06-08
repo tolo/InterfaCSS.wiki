@@ -1,14 +1,50 @@
-## Element names (TODO)
-The element name specifies the view class to use.
+## Introduction
+Besides supporting creation of UI elements via various factory methods, `ISSViewBuilder` also supports using an XML file for defining a complete view hierarchy. 
 
-## Attributes (TODO)
-* `id`
-* `class` - style class
-* `property`
-* `prototype`
-* `prototypeScope` - parent or global
-* `addSubview` - add as subview (YES/NO)
-* `implementation` - custom implementation class name
+The file can either be loaded from the mail bundle like this:
+
+```objective-c
++ (ISSRootView*) loadViewHierarchyFromMainBundleFile:(NSString*)fileName fileOwner:(id)fileOwner
+```
+
+or from an arbitrary location like this:
+
+```objective-c
++ (ISSRootView*) loadViewHierarchyFromFile:(NSString*)fileName fileOwner:(id)fileOwner
+```
+
+
+## Element names
+The element name specifies the view class to use. The supported elements are currently:
+
+* `collectionView` - UICollectionView
+* `imageView` - UIImageView
+* `scrollView` - UIScrollView
+* `tableView` - UITableView
+* `view` - UIView
+* `webView` - UIWebView
+* `activityIndicator` - UIActivityIndicatorView
+* `button` - UIButton
+* `collectionViewCell` - UICollectionViewCell
+* `label` - UILabel
+* `progressView` - UIProgressView
+* `slider` - UISlider
+* `stepper` - UIStepper
+* `switch` - UISwitch
+* `textfield` - UITextField
+* `textview` - UITextView
+* `tableviewCell` - UITableViewCell
+
+
+## Attributes
+* `id` - the identifier of the element. Used by `ISSLayout` and is also exposed by the property `elementIdISS` in [`UIView+InterfaCSS.h`](InterfaCSS/UI/UIView+InterfaCSS.h).
+* `class` - style class (multiple classes are separated by whitespace)
+* `property` - the name of a property in the closest parent element, or the specified `fileOwner`, to which a reference to the created element will be assigned.
+* `layout` - an [ISSLayout](https://github.com/tolo/InterfaCSS/wiki/ISSLayout-Reference) definition
+* `prototype` - specifies the name of a prototype. When this attribute is specified, the element will not be directly added to the view hierarchy - instead, only a prototype will be registered.
+* `prototypeScope` - `parent` (meaning that the prototype only will be available within/below the parent element)  or `global`
+* `addSubview` - add as subview (`YES`/`NO`, default is `YES`)
+* `implementation` - custom implementation class name - overrides the default class name corresponding to the tag name
 * `layoutClass` - UICollectionViewLayout class name
 
 
@@ -16,15 +52,13 @@ The element name specifies the view class to use.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <view class="prototypeExampleMainView">
-        <label property="mainTitleLabel" class="mainTitleLabel"/>
+        <label id="mainTitleLabel"/>
         <label property="mainSubtitleLabel" class="mainSubtitleLabel"/>
         
         <tableview property="tableView" class="prototypeExampleTable">
             <!-- Example on how you can create a prototype UITableViewCell: -->
             <tableViewCell prototype="prototypeExampleCell" class="prototypeExampleCell" impl="PrototypeExampleCell">
                 <label property="label1" class="prototypeExampleCellLabel1"/>
-                <label property="label2" class="prototypeExampleCellLabel2"/>
-                <label property="label3" class="prototypeExampleCellLabel3"/>
                 
                 <!-- Example on how you can directly set the backgroundView and selectedBackgroundView properties of a UITableViewCell: -->
                 <view property="backgroundView" class="cellBackgroundView" add="NO"/>
