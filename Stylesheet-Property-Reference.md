@@ -158,7 +158,9 @@ Example:
 
 
 ##<a name="Parameters">Property Parameters</a>
-Some properties support specifying a set of parameters (or conditions) after the property name. These parameters are always expressed as enumeration values, see each property for supported types. Below is a reference of the supported parameter types and possible values 
+Some properties support specifying a set of parameters (or conditions) after the property name. These parameters are always expressed as enumeration values, see each property for supported types and the order of the parameters. Parameters are expressed like this: `titleColor(highlighted): red`. Multiple parameter values are separated by comma (`,`).
+
+Below is a reference of the supported parameter types and possible values:
 
 * <a name="ControlState">Control state parameters</a>: 
   * **normal** : `UIControlStateNormal`
