@@ -308,6 +308,8 @@ title | [`NSString`](#NSString) |  | [`UIControlState`](#ControlState)
 titleColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 titleEdgeInsets | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 titleShadowColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
+*titleLabel* <sup>[*](#footnote-*)</sup> | [`UILabel`](#UILabel) |  | 
+*imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
 
 ###<a name="UICollectionView">UICollectionView</a> 
 Class | Type | Enum values | Parameter values 
@@ -533,6 +535,9 @@ selectionStyle | [`Enum`](#Enum) | gray, none, default, blue |
 separatorInset | [`UIEdgeInsets`](#UIEdgeInsets) |  | 
 shouldIndentWhileEditing | [`Boolean`](#Boolean) |  | 
 showsReorderControl | [`Boolean`](#Boolean) |  | 
+*imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
+*imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
+*imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
 
 ###<a name="UITextField">UITextField</a> 
 Class | Type | Enum values | Parameter values 
@@ -607,3 +612,7 @@ paginationBreakingMode | [`Enum`](#Enum) | page, column |
 paginationMode | [`Enum`](#Enum) | bottomtotop, righttoleft, toptobottom, lefttoright, unpaginated | 
 scalesPageToFit | [`Boolean`](#Boolean) |  | 
 suppressesIncrementalRendering | [`Boolean`](#Boolean) |  | 
+
+
+
+<a name="footnote-*">* *Valid prefix for nested properties*</a>
