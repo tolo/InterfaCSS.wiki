@@ -277,10 +277,10 @@ hidesWhenStopped | [`Boolean`](#Boolean) |  |
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backButtonBackgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics)
-backButtonBackgroundVerticalPositionAdjustment | [`UIOffset`](#UIOffset) |  | [`UIBarMetrics`](#BarMetrics)
+backButtonBackgroundVerticalPositionAdjustment | [`Number`](#Number) |  | [`UIBarMetrics`](#BarMetrics)
 backButtonTitlePositionAdjustment | [`UIOffset`](#UIOffset) |  | [`UIBarMetrics`](#BarMetrics)
 backgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
-backgroundVerticalPositionAdjustment | [`UIOffset`](#UIOffset) |  | [`UIBarMetrics`](#BarMetrics)
+backgroundVerticalPositionAdjustment | [`Number`](#Number) |  | [`UIBarMetrics`](#BarMetrics)
 enabled | [`Boolean`](#Boolean) |  | 
 font | [`UIFont`](#UIFont) |  | [`UIControlState`](#ControlState)
 image | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
@@ -415,7 +415,7 @@ barTintColor | [`UIColor`](#UIColor) |  |
 imageForSearchBarIcon | [`UIImage`](#UIImage) |  | [`UISearchBar`](#SearchBar), [`UIControlState`](#ControlState)
 keyboardType | [`Enum`](#Enum) | numbersAndPunctuation, emailAddress, default, numberPad, twitter, webSearch, phonePad, alphabet, decimalPad, namePhonePad, URL, asciiCapable | 
 placeholder | [`NSString`](#NSString) |  | 
-positionAdjustmentForSearchBarIcon | [`UIImage`](#UIImage) |  | [`UISearchBar`](#SearchBar)
+positionAdjustmentForSearchBarIcon | [`UIOffset`](#UIOffset) |  | [`UISearchBar`](#SearchBar)
 prompt | [`NSString`](#NSString) |  | 
 scopeBarBackgroundImage | [`UIImage`](#UIImage) |  | 
 scopeBarButtonBackgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
