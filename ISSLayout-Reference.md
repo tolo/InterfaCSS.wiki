@@ -1,7 +1,7 @@
 # ISSLayout Reference
 
 ## Layout attributes
-A layout definition consist of a series of layout attributes, separated by a comma (`,`) or a dot (`.`), and can look like this:
+A layout definition consist of a series of layout attributes, separated by a comma (`,`), a dot (`.`) or whitespace, and can look like this:
 
 ```css
 #element1 {
@@ -18,6 +18,8 @@ A layout definition consist of a series of layout attributes, separated by a com
 * `size(width value, height value)`
 * `sizeToFit(width value, height value)` - The values are used as input to `-[UIView sizeThatFits:]`, and the result is the used as the size of the element
 
+Note: if no size attribute is specified in the layout, the [intrinsic content size](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIView_Class/#//apple_ref/occ/instm/UIView/intrinsicContentSize) of the element is used.
+
 ### Position attributes
 * `left(value)`
 * `leftMargin(value)` - relative to left layout margin
@@ -29,10 +31,10 @@ A layout definition consist of a series of layout attributes, separated by a com
 * `bottomMargin(value)` - relative to bottom layout margin
 * `centerX(value)`
 * `centerY(value)`
-* `leftTop(left value, top value)` or `topLeft(left value, top value)`
-* `rightTop(right value, top value)` or `topRight(right value, top value)`
-* `leftBottom(left value, bottom value)` or `bottomLeft(left value, bottom value)`
-* `rightBottom(right value, bottom value)` or `bottomRight(right value, bottom value)`
+* `leftTop(left value, top value)` or `topLeft(*left* value, top value)`
+* `rightTop(right value, top value)` or `topRight(*right* value, top value)`
+* `leftBottom(left value, bottom value)` or `bottomLeft(*left* value, bottom value)`
+* `rightBottom(right value, bottom value)` or `bottomRight(*right* value, bottom value)`
 * `center(centerX value, centerY value)`
 
 ## Attribute values
