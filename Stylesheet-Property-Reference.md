@@ -1,6 +1,7 @@
 ### Table of Contents
 1. [Property Value Types and Formats](#PropertyValueTypes)  
    1. [Boolean](#Boolean) 
+   * [Number](#Number) 
    * [Enum](#Enum) 
    * [Layout](#Layout)
    * [UIEdgeInsets](#UIEdgeInsets)
@@ -47,8 +48,12 @@
 As of version 0.9.10, the keyword `current` can be used as a value for any property to instruct InterfaCSS to forgo setting that property. This can for instance be useful to prevent overwriting of a property value when the value has been modified in code, or in case the default value of the property is desired.
 
 ###<a name="Boolean">Boolean</a>
-* `YES` or `NO`
-* See `-[NSString boolValue]` for more supported values
+* `YES` or `NO` - see `-[NSString boolValue]` for more supported values
+* Simple boolean expressions (parsed using `NSPredicate`)
+
+###<a name="Number">Number</a>
+* A number - integer or floating point.
+* A simple mathematical expression, like `1 + @myVariable * 2` (parsed using `NSExpression`) 
 
 ###<a name="Enum">Enum</a>
 Property dependent, but always a expressed as a string on the form `enumValue` (i.e. no quotes). The enum value can either be the full enum name (e.g. `UIActivityIndicatorViewStyleWhiteLarge`) or a shorthand form, which can be derived by removing the enum type prefix from the enum name (e.g. `whiteLarge`).
