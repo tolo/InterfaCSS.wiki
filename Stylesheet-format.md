@@ -3,12 +3,10 @@
 
 InterfaCSS does not try to impose some artificial mapping layer between the stylesheet format and iOS - the names of stylesheet properties are the same as the actual UI object properties they set (except that case is not important and you may insert dashes anywhere you fancy). 
 
-The format of the stylesheet files used by InterfaCSS is in structure essentially the same as standard CSS used for the web - what differs is basically the properties you can use and the supported [selectors](http://www.w3.org/TR/selectors).
-
-This is what InterfaCSS supports:
+The format of the stylesheet files used by InterfaCSS is in structure essentially the same as standard CSS used for the web - what differs is basically the properties you can use and the supported [selectors](http://www.w3.org/TR/selectors) (although you can actually use most of the standard W3C CSS selectors).
 
 
-#### Styling by type, style class or elementID
+#### Selectors
 * Type (e.g. `UILabel`), style class (e.g. `.myStyleClass`), element id (e.g. `#myElement`), and wildcard (`*`) selectors are supported.
 * The default set of supported type selectors are the UIKit classes mentioned in the stylesheet reference, such as `UIView`, `UILabel`, `UIButton` etc (case insensitive, 'UI' is optional).
 * Custom classes are also supported as type selectors (type selector must match existing class name exactly).
