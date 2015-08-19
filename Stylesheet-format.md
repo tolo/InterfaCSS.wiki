@@ -14,7 +14,7 @@ The format of the stylesheet files used by InterfaCSS is in structure essentiall
 
 
 #### Selector chains - match declarations against particular hierarchy of elements
-* InterfaCSS supportes **descendant** (whitespace), **child** (`>`), **adjacent sibling** (`+`) and **general sibling** (`~`) selector combinators.
+* InterfaCSS supports **descendant** (whitespace), **child** (`>`), **adjacent sibling** (`+`) and **general sibling** (`~`) selector combinators.
 * Multiple selectors / selector chains may be specified for each declaration block (separated by comma).
 * Nested declarations can be used as a convenient way to create descendant selector chains.
 
