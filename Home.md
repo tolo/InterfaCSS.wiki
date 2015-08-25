@@ -1,4 +1,9 @@
-##Welcome to the InterfaCSS wiki!
+##Welcome to the InterfaCSS Wiki!
+
+
+***[Using InterfaCSS](Using-InterfaCSS)***  
+A good place to start.
+
 
 ***[Stylesheet Format](Stylesheet-format)***  
 Learn about the syntax used for specifying styling information.  
