@@ -9,29 +9,29 @@ A UI element can be associated with multiple style classes and a single elementI
 
 The most commonly used properties and methods are probably these:
 
-* [`styleClassISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L21) - convenience property for setting a single style class for the element, or multiple classes separated by whitespace.
-* [`elementIdISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L52) - property for getting/setting the element identifier
-* [`addStyleClassISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L83) - adds a single style class, and schedules re-styling of the element
-* [`removeStyleClassISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L104) - adds a single style class, and schedules re-styling of the element
-* [`applyStylingISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L153) - applies styling to this view and its subviews, if not already applied.
+* [`styleClassISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L21) - convenience property for setting a single style class for the element, or multiple classes separated by whitespace.
+* [`elementIdISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L52) - property for getting/setting the element identifier
+* [`addStyleClassISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L83) - adds a single style class, and schedules re-styling of the element
+* [`removeStyleClassISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L104) - adds a single style class, and schedules re-styling of the element
+* [`applyStylingISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L153) - applies styling to this view and its subviews, if not already applied.
 
 
 If you need more control over how/when styling is applied, have a look at these properties and methods also:
 
-* [`willApplyStylingBlockISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L32) - specify a block to be run before styling.
-* [`didApplyStylingBlockISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L37) - specify a block to be run after styling.
-* [`disableStylingISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L202) - disable styling entirely of view.
-* [`enableStylingISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L209) - re-enable styling of view.
-* [`applyStylingOnceISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L170) - apply styling only once for the view (then disable styling).
-* [`disableStylingForPropertyISS:`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L219) - disable styling of a specific property in a view.
-* [`enableStylingForPropertyISS:`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L226) - re-enable styling of property.
-* [`customStylingIdentityISS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L49) - specify a custom styling identity to increase performance.
+* [`willApplyStylingBlockISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L32) - specify a block to be run before styling.
+* [`didApplyStylingBlockISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L37) - specify a block to be run after styling.
+* [`disableStylingISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L202) - disable styling entirely of view.
+* [`enableStylingISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L209) - re-enable styling of view.
+* [`applyStylingOnceISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L170) - apply styling only once for the view (then disable styling).
+* [`disableStylingForPropertyISS:`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L219) - disable styling of a specific property in a view.
+* [`enableStylingForPropertyISS:`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L226) - re-enable styling of property.
+* [`customStylingIdentityISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L49) - specify a custom styling identity to increase performance.
 
 
 ###Applying style
-Whenever the styles of a view are changed (for instance when you call `self.view.styleClassISS = @"myGroovyStyleClass"`), InterfaCSS will re-apply styles automatically. This is normally done asynchronously (to avoid doing too much re-styling), so if you need the styles to be applied right away, you have to call the method `applyStylingISS` in [`UIView+InterfaCSS.h`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h).
+Whenever the styles of a view are changed (for instance when you call `self.view.styleClassISS = @"myGroovyStyleClass"`), InterfaCSS will re-apply styles automatically. This is normally done asynchronously (to avoid doing too much re-styling), so if you need the styles to be applied right away, you have to call the method `applyStylingISS` in [`UIView+InterfaCSS.h`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h).
 
-There are also other cases when you might have to manually tell InterfaCSS to re-apply styles. For instance, if a view is thrown around in the view hierarchy (i.e. moved to a new super view), styling might not be applied to that view directly, and you must again call a method like `applyStylingISS` to initiate styling. You can also use an [`ISSRootView.h`](../../blob/master/InterfaCSS/UI/ISSRootView.h) as the root of a view (sub) tree - this class makes sure that styling is applied whenever the view moves to a new super view, window or if the `frame` property is changed is changed
+There are also other cases when you might have to manually tell InterfaCSS to re-apply styles. For instance, if a view is thrown around in the view hierarchy (i.e. moved to a new super view), styling might not be applied to that view directly, and you must again call a method like `applyStylingISS` to initiate styling. You can also use an [`ISSRootView.h`](../blob/master/InterfaCSS/UI/ISSRootView.h) as the root of a view (sub) tree - this class makes sure that styling is applied whenever the view moves to a new super view, window or if the `frame` property is changed is changed
 
 
 > ***Tip:*** If you create your view hierarchy using a view builder (and use `[ISSViewBuilder rootViewWithStyle:]` to create the root view) or if you use an *XML view definition file*, an `ISSRootView` is automatically created.
@@ -73,7 +73,7 @@ If you enable this feature, styling is automatically applied to any instance of 
 
 View setup can be done in a few different ways, depending on you preference:
 
-* In code with the help of the builder methods defined in [`ISSViewBuilder`](../../blob/master/InterfaCSS/UI/ISSViewBuilder.h)
+* In code with the help of the builder methods defined in [`ISSViewBuilder`](../blob/master/InterfaCSS/UI/ISSViewBuilder.h)
 * By using an XML-based [view definition file](View-Definition-File-Reference)
 * Using Interface Builder
 
@@ -135,8 +135,8 @@ When creating your view hierarchy using a view definition file, you have the opt
    ...
 ```
 
-For dequeuing cells defined as prototypes, have a look at the methods provided by the categories [`UICollectionView+InterfaCSS.h`](../../blob/master/InterfaCSS/UI/UICollectionView+InterfaCSS.h) and
-[`UITableView+InterfaCSS.h`](../../blob/master/InterfaCSS/UI/UITableView+InterfaCSS.h).
+For dequeuing cells defined as prototypes, have a look at the methods provided by the categories [`UICollectionView+InterfaCSS.h`](../blob/master/InterfaCSS/UI/UICollectionView+InterfaCSS.h) and
+[`UITableView+InterfaCSS.h`](../blob/master/InterfaCSS/UI/UITableView+InterfaCSS.h).
 
 
 
@@ -192,7 +192,7 @@ UIColor* someColor = [[InterfaCSS sharedInstance] transformedValueOfStyleSheetVa
 
 ## Extending InterfaCSS
 
-You can extend InterfaCCS by for instance registering custom styleable properties and custom prefix key paths for nested properties, via the class [`ISSPropertyRegistry`](../../blob/master/InterfaCSS/Model/ISSPropertyRegistry.h), accessible through the property `propertyRegistry` in [`InterfaCSS`](../../blob/master/InterfaCSS/InterfaCSS.h).
+You can extend InterfaCCS by for instance registering custom styleable properties and custom prefix key paths for nested properties, via the class [`ISSPropertyRegistry`](../blob/master/InterfaCSS/Model/ISSPropertyRegistry.h), accessible through the property `propertyRegistry` in [`InterfaCSS`](../blob/master/InterfaCSS/InterfaCSS.h).
 
 Registering a simple KVC accessible property is easy:
 
