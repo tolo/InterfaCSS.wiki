@@ -5,7 +5,7 @@
 ## How styling works
 
 ###Giving elements style
-A UI element can be associated with multiple style classes and a single elementId. This information, along with the actual (implementation) class of the element is then used to match declaration in stylesheets with the element. The easiest way of manipulating the styling information of an element is to use the [`UIView+InterfaCSS`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h) category.
+A UI element can be associated with multiple style classes and a single elementId. This information, along with the actual (implementation) class of the element is then used to match declaration in stylesheets with the element. The easiest way of manipulating the styling information of an element is to use the [`UIView+InterfaCSS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h) category.
 
 The most commonly used properties and methods are probably these:
 
