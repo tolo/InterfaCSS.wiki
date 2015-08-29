@@ -69,6 +69,35 @@ If you enable this feature, styling is automatically applied to any instance of 
 
 
 
+## Stylesheets
+To get styling information into your app, you must first tell InterfaCSS what stylesheet file(s) to load. The most common method is to use a stylesheet located in your application bundle (loaded using the method `-[InterfaCSS loadStyleSheetFromMainBundleFile:]`), but you can also load stylesheets from an absolute file path in the local file system (`-[InterfaCSS loadStyleSheetFromFile:]`). You can of course load as many stylesheets as you wish, and for larger applications you will likely want to use more than one stylesheet (and probably also *scoped* stylesheets - see below).
+
+The most common place to load stylesheets is in the `AppDelegate`, but you can also defer loading of stylesheets until the are actually needed. When a stylesheet is no longer needed, you can simply unload it (`-[InterfaCSS unloadStyleSheet:refreshStyling]`) or mark it as inactive (set `active` to `NO` on the `ISSStyleSheet` object).
+
+
+### Scoped stylesheets
+Sometimes it can be useful to compartmentalize style information, and prevent it from leaking out and possibly interfering with other parts of the application. This can be accomplished by specifying a *scope* when loading a stylesheet. Doing so will make sure the styles it in are only processed for views under a particular view controller (for instance), and will make it possible for views outside the scope to quickly ignore the stylesheet (which will benefit performance).
+
+```objective-c
+ISSStyleSheetScope* scope = [ISSStyleSheetScope scopeWithViewControllerClasses:@[BraveNewViewController.class, MyOtherBraveNewViewController.class]];
+[[InterfaCSS interfaCSS] loadStyleSheetFromMainBundleFile:@"stylesForOnePartOfTheApp.css" withScope:scope];
+```
+
+
+### "Live", auto-refreshable stylesheets
+InterfaCSS also supports using "live", auto-refreshable stylesheets, which can be very useful to avoid those frustrating `compile`/`deploy`/`launch`/`returnToWhereYouWere`-cycles when you are fine-tuning your styles. Auto-refreshable stylesheets can either be loaded from a ***local file*** (that will be monitored for changes) or from a file located on a ***remote (HTTP) server*** (that will be polled at regular intervals). Note though that this feature is only intended for use during development, and it's recommended that you use this type of stylesheet *in addition* to your regular stylesheets (i.e. not instead of).
+
+```objective-c
+/* For local (simulator) use, you can for instance load the actual css file used in your project as an auto-refreshable stylesheet: */
+[[InterfaCSS interfaCSS] loadRefreshableStyleSheetFromLocalFile:@"/Users/username/myCoolXcodeProject/myDazzlingStyles.css"];
+/* Or if you want to be able to run on a device, you can for instance simply upload the file to your cloud provider of choice: */
+[[InterfaCSS interfaCSS] loadRefreshableStyleSheetFromURL:
+   [NSURL URLWithString:@"http://www.mygroovycloudprovider.com/user/directory/mymyDazzlingStyles.css"]];
+```
+
+For more control over how auto-refreshable stylesheets are managed, have a look at the properties `stylesheetAutoRefreshInterval` and `processRefreshableStylesheetsLast` in `InterfaCSS`.
+
+
 ## Creating a view hierarchy
 
 View setup can be done in a few different ways, depending on you preference:
