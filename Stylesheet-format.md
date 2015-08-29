@@ -45,7 +45,7 @@ ancestor element with the element ID 'someElement' */
     * Interface orientation: `landscape`, `landscapeLeft`, `landscapeRight`, `portrait`, `portraitUpright`, `portraitUpSideDown`
     * Device type and size classes: `pad`, `phone`, `regularWidth`, `compactWidth`, `regularHeight`, `compactHeight`
     * Element state: `enabled`, `disabled`, `selected`, `highlighted` (for `UIControl` and others)
-    * [Structural pseudo classes](http://www.w3.org/TR/selectors/#structural-pseudos), such as `firstChild`, `lastOfType` etc
+    * [Structural pseudo classes](http://www.w3.org/TR/selectors/#structural-pseudos), such as `root` (matches if element is the root view of a view controller), `firstChild`, `lastOfType` etc
 <br/>
 
 * Multiple pseudo classes can be chained (e.g. `.style:pad:landscape`).
