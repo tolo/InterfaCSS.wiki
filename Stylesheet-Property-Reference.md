@@ -148,6 +148,7 @@ Insets are specified like this:
 * `"A String"`
 * `'A String'`
 * `AString`
+* You can also make strings localized (`NSLocalizedString`) like this: `L("string")` or `localized("string")`
 
 ###<a name="NSAttributedString">NSAttributedString</a>
 Attributed strings are specified on the form 
