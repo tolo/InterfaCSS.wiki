@@ -37,7 +37,7 @@ The element name specifies the view class to use. The supported elements are cur
 * `YourOwnClassName` - Creates an instance of your custom class and adds it to the view hierarchy
 
 ## Attributes
-* `id` - the identifier of the element. Used by `ISSLayout` and is also exposed by the property `elementIdISS` in [`UIView+InterfaCSS.h`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h).
+* `id` - a string used to (uniquely) identify the element. This can be used as an element id selector in stylesheets (which is useful when for instance using `ISSLayout`) and is also exposed by the property `elementIdISS` in [`UIView+InterfaCSS.h`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h).
 * `class` - style class (multiple classes are separated by whitespace)
 * `property` - the name of a property in the closest parent element, or the specified `fileOwner`, to which a reference to the created element will be assigned.
 * `layout` - an [ISSLayout](https://github.com/tolo/InterfaCSS/wiki/ISSLayout-Reference) definition
