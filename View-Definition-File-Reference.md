@@ -41,7 +41,7 @@ The element name specifies the view class to use. The supported elements are cur
 * `class` - style class (multiple classes are separated by whitespace)
 * `property` - the name of a property in the closest parent element, or the specified `fileOwner`, to which a reference to the created element will be assigned.
 * `layout` - an [ISSLayout](https://github.com/tolo/InterfaCSS/wiki/ISSLayout-Reference) definition
-* `prototype` - specifies the name of a prototype. When this attribute is specified, the element will not be directly added to the view hierarchy - instead, only a prototype will be registered.
+* `prototype` - specifies the name of a [prototype](https://github.com/tolo/InterfaCSS/wiki/Using-InterfaCSS#prototypes). When this attribute is specified, the element will not be directly added to the view hierarchy - instead, only a prototype will be registered.
 * `prototypeScope` - `parent` (meaning that the prototype only will be available within/below the parent element)  or `global`
 * `addSubview` - add as subview (`YES`/`NO`, default is `YES`)
 * `implementation` - custom implementation class name - overrides the default class name corresponding to the tag name
