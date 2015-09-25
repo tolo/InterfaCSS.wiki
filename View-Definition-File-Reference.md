@@ -34,7 +34,7 @@ The element name specifies the view class to use. The supported elements are cur
 * `textfield` - UITextField
 * `textview` - UITextView
 * `tableviewCell` - UITableViewCell
-
+* `YourOwnClassName` - Creates an instance of your custom class and adds it to the view hierarchy
 
 ## Attributes
 * `id` - the identifier of the element. Used by `ISSLayout` and is also exposed by the property `elementIdISS` in [`UIView+InterfaCSS.h`](../../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h).
