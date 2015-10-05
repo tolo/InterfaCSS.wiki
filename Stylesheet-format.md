@@ -43,7 +43,10 @@ ancestor element with the element ID 'someElement' */
 #### Pseudo classes
 * InterfaCSS supports these types of pseudo classes:
     * Interface orientation: `landscape`, `landscapeLeft`, `landscapeRight`, `portrait`, `portraitUpright`, `portraitUpSideDown`
-    * Device type and size classes: `pad`, `phone`, `regularWidth`, `compactWidth`, `regularHeight`, `compactHeight`
+    * Device type: `pad`, `phone`, `tv`
+    * Size classes: `regularWidth`, `compactWidth`, `regularHeight`, `compactHeight`
+    * OS version and device mode: `minosversion`, `maxosversion`, `devicemodel`
+    * Screen dimensions: `screenwidth`, `screenwidthlessthan`, `screenwidthgreaterthan`, `screenheight`, `screenheightlessthan`, `screenheightgreaterthan`
     * Element state: `enabled`, `disabled`, `selected`, `highlighted` (for `UIControl` and others)
     * [Structural pseudo classes](http://www.w3.org/TR/selectors/#structural-pseudos), such as `root` (matches if element is the root view of a view controller), `firstChild`, `lastOfType` etc
 <br/>
