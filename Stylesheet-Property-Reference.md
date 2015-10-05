@@ -226,13 +226,29 @@ The following size classes may be used in style declarations, to impose conditio
 * portraitUpright
 * portraitUpsideDown
 
-### Traits / size classes
+### Device type
 * pad
 * phone
+* tv
+
+### Size classes
 * regularWidth
 * compactWidth
 * regularHeight
 * compactHeight
+
+### OS version and device model
+* minosversion 
+* maxosversion 
+* devicemodel
+
+### Screen dimensions
+* screenwidth 
+* screenwidthlessthan 
+* screenwidthgreaterthan 
+* screenheight 
+* screenheightlessthan 
+* screenheightgreaterthan
 
 ### UI element state
 * enabled
