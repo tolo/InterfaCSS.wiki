@@ -174,6 +174,13 @@ For dequeuing cells defined as prototypes, have a look at the methods provided b
 ### Using Interface Builder
 Even if you decide to use Interface Builder to create your views, you can still get help from InterfaCSS with styling. By using `IBInspectable`, InterfaCSS exposes the properties `styleClassISS` and `elementIdISS` to you, directly on the *Attributes inspector* "tab" in IB.
 
+> Note 1: To be able to use the `IBInspectable` properties exposed by InterfaCSS, your pod file needs to include the following:
+```
+    platform :ios, "8.0"
+    use_frameworks!
+```
+
+> Note 2: You can of course also use `User Defined Runtime Attributes` on the **Identity Inspector** tab in IB to set the above properties.
 
 
 ## Layout of views
