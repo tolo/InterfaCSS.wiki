@@ -153,7 +153,7 @@ And the file itself could look like this:
 ```
 
 ### Prototypes
-When creating your view hierarchy using a view definition file, you have the option to use something called *prototype views*. This is pretty much what it sounds like - definitions of prototypes for creating multiple views with the same configuration (and subviews). This can be useful for many think, but one of the more common uses are for table and collection view cells. Example:
+When creating your view hierarchy using a view definition file, you have the option to use something called *prototype views*. This is pretty much what it sounds like - definitions of prototypes for creating multiple views with the same configuration (and subviews). This can be useful for many things, but one of the more common uses are for table and collection view cells. Example:
 
 ```xml
    ...
