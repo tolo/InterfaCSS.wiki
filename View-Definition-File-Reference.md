@@ -46,6 +46,7 @@ The element name specifies the view class to use. The supported elements are cur
 * `addSubview` - add as subview (`YES`/`NO`, default is `YES`)
 * `implementation` - custom implementation class name - overrides the default class name corresponding to the tag name
 * `layoutClass` - UICollectionViewLayout class name
+* `accessibilityIdentifier' - UIAccessibilityIdentification.accessibilityIdentifier - used for [UI Testing](https://developer.apple.com/library/tvos/documentation/DeveloperTools/Conceptual/InstrumentsUserGuide/UIAutomation.html)
 
 
 ## Example: 
@@ -55,7 +56,7 @@ The element name specifies the view class to use. The supported elements are cur
         <label id="mainTitleLabel"/>
         <label property="mainSubtitleLabel" class="mainSubtitleLabel"/>
         
-        <tableview property="tableView" class="prototypeExampleTable">
+        <tableview property="tableView" class="prototypeExampleTable" accessibilityIdentifer="mainTable">
             <!-- Example on how you can create a prototype UITableViewCell: -->
             <tableViewCell prototype="prototypeExampleCell" class="prototypeExampleCell" impl="PrototypeExampleCell">
                 <label property="label1" class="prototypeExampleCellLabel1"/>
