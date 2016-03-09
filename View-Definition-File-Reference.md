@@ -46,7 +46,7 @@ The element name specifies the view class to use. The supported elements are cur
 * `addSubview` - add as subview (`YES`/`NO`, default is `YES`)
 * `implementation` - custom implementation class name - overrides the default class name corresponding to the tag name
 * `layoutClass` - UICollectionViewLayout class name
-* `accessibilityIdentifier' - UIAccessibilityIdentification.accessibilityIdentifier - used for [UI Testing](https://developer.apple.com/library/tvos/documentation/DeveloperTools/Conceptual/InstrumentsUserGuide/UIAutomation.html)
+* `accessibilityIdentifier` - UIAccessibilityIdentification.accessibilityIdentifier - used for [UI Testing](https://developer.apple.com/library/tvos/documentation/DeveloperTools/Conceptual/InstrumentsUserGuide/UIAutomation.html)
 
 
 ## Example: 
