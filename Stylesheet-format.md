@@ -95,7 +95,7 @@ UILabel {
 
 #### Extending existing declarations (*version 1.5*)
 
-Using the `@extend` keyword, you can reuse the styles in another declaration. This is particularly useful when the application uses multiple stylesheets, and you don't want to keep adding more selectors to a base declarations.
+Using the `@extend` keyword, you can reuse the styles in another declaration. This is particularly useful when the application uses multiple stylesheets, and you don't want to keep adding more selectors to a base declaration.
 
 ```css
 .rounded {
