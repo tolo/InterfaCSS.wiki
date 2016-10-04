@@ -104,10 +104,11 @@ Using the `@extend` keyword, you can reuse the styles in another declaration. Th
 }
 
 .roundedRed {
-    @extend .semitransparent;
+    @extend .rounded;
     backgroundColor: red;
 }
 ```
+
 
 #### Comments
 
