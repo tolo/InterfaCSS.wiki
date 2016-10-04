@@ -8,6 +8,7 @@ The format of the stylesheet files used by InterfaCSS is in structure essentiall
 
 #### Selectors
 * Type (e.g. `UILabel`), style class (e.g. `.myStyleClass`), element id (e.g. `#myElement`), and wildcard (`*`) selectors are supported.
+* Multiple style classes can be chained, e.g. `.class1.class2` (*version 1.5*).
 * The default set of supported type selectors are the UIKit classes mentioned in the stylesheet reference, such as `UIView`, `UILabel`, `UIButton` etc (case insensitive, 'UI' is optional).
 * Custom classes are also supported as type selectors (type selector must match existing class name exactly).
 * View controller classes may also be used as type selectors.
@@ -91,6 +92,22 @@ UILabel {
 }
 ```
 
+
+#### Extending existing declarations (*version 1.5*)
+
+Using the `@extend` keyword, you can reuse the styles in another declaration. This is particularly useful when the application uses multiple stylesheets, and you don't want to keep adding more selectors to a base declarations.
+
+```css
+.rounded {
+    clipsToBounds: true;
+    cornerRadius: 4;
+}
+
+.roundedRed {
+    @extend .semitransparent;
+    backgroundColor: red;
+}
+```
 
 #### Comments
 
