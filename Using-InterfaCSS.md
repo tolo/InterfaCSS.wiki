@@ -1,10 +1,10 @@
-#Using InterfaCSS
+# Using InterfaCSS
 
 
 
 ## How styling works
 
-###Giving elements style
+### Giving elements style
 A UI element can be associated with multiple style classes and a single elementId. This information, along with the actual (implementation) class of the element is then used to match declaration in stylesheets with the element. The easiest way of manipulating the styling information of an element is to use the [`UIView+InterfaCSS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h) category.
 
 The most commonly used properties and methods are probably these:
@@ -28,7 +28,7 @@ If you need more control over how/when styling is applied, have a look at these 
 * [`customStylingIdentityISS`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h#L49) - specify a custom styling identity to increase performance.
 
 
-###Applying style
+### Applying style
 Whenever the styles of a view are changed (for instance when you call `self.view.styleClassISS = @"myGroovyStyleClass"`), InterfaCSS will re-apply styles automatically. This is normally done asynchronously (to avoid doing too much re-styling), so if you need the styles to be applied right away, you have to call the method `applyStylingISS` in [`UIView+InterfaCSS.h`](../blob/master/InterfaCSS/UI/UIView+InterfaCSS.h).
 
 There are also other cases when you might have to manually tell InterfaCSS to re-apply styles. For instance, if a view is thrown around in the view hierarchy (i.e. moved to a new super view), styling might not be applied to that view directly, and you must again call a method like `applyStylingISS` to initiate styling. You can also use an [`ISSRootView.h`](../blob/master/InterfaCSS/UI/ISSRootView.h) as the root of a view (sub) tree - this class makes sure that styling is applied whenever the view moves to a new super view, window or if the `frame` property is changed is changed
@@ -37,7 +37,7 @@ There are also other cases when you might have to manually tell InterfaCSS to re
 > ***Tip:*** If you create your view hierarchy using a view builder (and use `[ISSViewBuilder rootViewWithStyle:]` to create the root view) or if you use an *XML view definition file*, an `ISSRootView` is automatically created.
 
 
-###Styling of cells in table views and collection views
+### Styling of cells in table views and collection views
 Table view and collection view cells are other examples of cases when you might have to manually apply styling. And depending on the complexity of your selectors, you may have to apply the styling at a specific time, namely after the cell has been added to the view hierarchy. For example, say that you have a defined a style for a label in a table view cell like this:
 
 ```css
