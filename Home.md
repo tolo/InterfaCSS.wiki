@@ -1,4 +1,4 @@
-##Welcome to the InterfaCSS Wiki!
+## Welcome to the InterfaCSS Wiki!
 
 
 ***[Using InterfaCSS](Using-InterfaCSS)***  
