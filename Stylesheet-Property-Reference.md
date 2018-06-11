@@ -43,28 +43,28 @@
   * [UIWebView](#UIWebView) 
 
 
-##<a name="PropertyValueTypes">Property Value Types and Formats</a>
+## <a name="PropertyValueTypes">Property Value Types and Formats</a>
 
 As of version 0.9.10, the keyword `current` can be used as a value for any property to instruct InterfaCSS to forgo setting that property. This can for instance be useful to prevent overwriting of a property value when the value has been modified in code, or in case the default value of the property is desired.
 
-###<a name="Boolean">Boolean</a>
+### <a name="Boolean">Boolean</a>
 * `YES` or `NO` - see `-[NSString boolValue]` for more supported values
 * Simple boolean expressions (parsed using `NSPredicate`)
 
-###<a name="Number">Number</a>
+### <a name="Number">Number</a>
 * A number - integer or floating point.
 * A simple mathematical expression, like `1 + @myVariable * 2` (parsed using `NSExpression`) 
 
-###<a name="Enum">Enum</a>
+### <a name="Enum">Enum</a>
 Property dependent, but always a expressed as a string on the form `enumValue` (i.e. no quotes). The enum value can either be the full enum name (e.g. `UIActivityIndicatorViewStyleWhiteLarge`) or a shorthand form, which can be derived by removing the enum type prefix from the enum name (e.g. `whiteLarge`).
 
-###<a name="Layout">Layout</a>
+### <a name="Layout">Layout</a>
 See [ISSLayout Reference](https://github.com/tolo/InterfaCSS/wiki/ISSLayout-Reference).
 
-###<a name="UIEdgeInsets">UIEdgeInsets</a>
+### <a name="UIEdgeInsets">UIEdgeInsets</a>
 * `insets(top, left, bottom, right)`
 
-###<a name="UIImage">UIImage</a>
+### <a name="UIImage">UIImage</a>
 * `image.png` or `image(image.png)`
 * `image(image.png, leftCapWidth, topCapHeight)` 
   * Uses `[UIImage stretchableImageWithLeftCapWidth:topCapHeight]`
@@ -72,10 +72,10 @@ See [ISSLayout Reference](https://github.com/tolo/InterfaCSS/wiki/ISSLayout-Refe
   * Uses `[UIImage resizableImageWithCapInsets:]`
 * Quotes around filename are optional
 
-###<a name="UIOffset">UIOffset</a>
+### <a name="UIOffset">UIOffset</a>
 * `offset(horizontal, vertical)`
 
-###<a name="UIFont">UIFont</a>
+### <a name="UIFont">UIFont</a>
 * `font-name size`, for example: `HelveticaNeue-Medium 14`
 
 Also, the following functions can be applied to fonts, to produce a new font value
@@ -83,7 +83,7 @@ Also, the following functions can be applied to fonts, to produce a new font val
 * `smaller(font, sizeDecrement)`
 * `fontWithSize(font, size)`
 
-###<a name="UIColor">UIColor</a>
+### <a name="UIColor">UIColor</a>
 * `rgb(r, g, b)` - example: `rgb(255, 128, 0)`
 * `rgba(r, g, b, a)` - example: `rgba(255, 128, 0, 0.5)`
 * Hex string, i.e. `#ffffff`
@@ -101,10 +101,10 @@ Furthermore, the following functions can be applied to colors, to produce new co
 
 Color functions (except gradient) can also be nested, for instance: `fadeout(darken(yellow, 20%), 50%)`
 
-###<a name="CGColor">CGColor</a>
+### <a name="CGColor">CGColor</a>
 Same as [`UIColor`](#UIColor).
 
-###<a name="CGRect">CGRect</a>
+### <a name="CGRect">CGRect</a>
 
 #### Fixed values
 `rect(x, y, width, height)` - creates a CGRect with absolute point values
@@ -127,30 +127,30 @@ Insets are specified like this:
 `sizeToFit(width, height)` - creates a CGRect by calling `-[UIView sizeThatFits:]`, using width & height (in absolute point values or parent relative (percentage) values) as parameter. Insets can be used in the same way as specified above.
 
 
-###<a name="CGPoint">CGPoint</a>
+### <a name="CGPoint">CGPoint</a>
 * `point(width, height)` - creates a CGPoint with absolute point values
 * `parent` - creates a CGPoint centered in the parent view
 * `parent(xOffset, yOffset)` - creates a CGPoint centered in the parent view, with the specified offset
 * `window` - creates a CGPoint centered in the main window
 * `window(xOffset, yOffset)` - creates a CGPoint centered in the main window, with the specified offset
 
-###<a name="CGSize">CGSize</a>
+### <a name="CGSize">CGSize</a>
 * `size(width, height)`
 
 
-###<a name="CGAffineTransform">CGAffineTransform</a>
+### <a name="CGAffineTransform">CGAffineTransform</a>
 * `rotate(degrees)`
 * `translate(xOffset, yOffset)`
 * `scale(xScale, yScale)`
 * Combine one or more of the three transforms by separating them with whitespace.
 
-###<a name="NSString">NSString</a>
+### <a name="NSString">NSString</a>
 * `"A String"`
 * `'A String'`
 * `AString`
 * You can also make strings localized (`NSLocalizedString`) like this: `L("string")` or `localized("string")`
 
-###<a name="NSAttributedString">NSAttributedString</a>
+### <a name="NSAttributedString">NSAttributedString</a>
 Attributed strings are specified on the form 
 
 ```"substring1" (attribute: value, ...), "substring2" (attribute: value, ...), ...```
@@ -176,7 +176,7 @@ Example:
 `attributedText: "hello" (font: HelveticaNeue-Medium 12, color: orange, baselineOffset: 1) " world" (font: HelveticaNeue-Bold 14, color: red);`
 
 
-##<a name="Parameters">Property Parameters</a>
+## <a name="Parameters">Property Parameters</a>
 Some properties support specifying a set of parameters (or conditions) after the property name. These parameters are always expressed as enumeration values, see each property for supported types and the order of the parameters. Parameters are expressed like this: `titleColor(highlighted): red`. Multiple parameter values are separated by comma (`,`).
 
 Below is a reference of the supported parameter types and possible values:
@@ -215,7 +215,7 @@ Below is a reference of the supported parameter types and possible values:
   * **iconSearch** : `UISearchBarIconSearch`
 
 
-##<a name="PseudoClasses">Pseudo classes</a>
+## <a name="PseudoClasses">Pseudo classes</a>
 The following size classes may be used in style declarations, to impose conditions on when a specific style is active or not:
 
 ### Interface orientation
@@ -268,11 +268,11 @@ The following size classes may be used in style declarations, to impose conditio
 * empty
 
 
-##<a name="Properties">Property Reference</a>
+## <a name="Properties">Property Reference</a>
 
 Below is a listing of all supported properties, listed under the UIKit class they belong to. 
 
-###<a name="UIView">UIView</a>
+### <a name="UIView">UIView</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 alpha | [`Number`](#Number) |  | 
@@ -301,14 +301,14 @@ tintColor | [`UIColor`](#UIColor) |  |
 transform | [`CGAffineTransform`](#CGAffineTransform) |  | 
 userInteractionEnabled | [`Boolean`](#Boolean) |  | 
 
-###<a name="UIActivityIndicatorView">UIActivityIndicatorView</a>
+### <a name="UIActivityIndicatorView">UIActivityIndicatorView</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 activityIndicatorViewStyle | [`Enum`](#Enum) | white, whiteLarge, gray | 
 color | [`UIColor`](#UIColor) |  | 
 hidesWhenStopped | [`Boolean`](#Boolean) |  | 
 
-###<a name="UIBarButtonItem">UIBarButtonItem</a>
+### <a name="UIBarButtonItem">UIBarButtonItem</a>
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backButtonBackgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics)
@@ -330,7 +330,7 @@ title | [`NSString`](#NSString) |  |
 titlePositionAdjustment | [`UIOffset`](#UIOffset) |  | [`UIBarMetrics`](#BarMetrics)
 width | [`Number`](#Number) |  | 
 
-###<a name="UIButton">UIButton</a> 
+### <a name="UIButton">UIButton</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 adjustsImageWhenDisabled | [`Boolean`](#Boolean) |  | 
@@ -349,14 +349,14 @@ titleShadowColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 *titleLabel* <sup>[*](#footnote-*)</sup> | [`UILabel`](#UILabel) |  | 
 *imageView* <sup>[*](#footnote-*)</sup> | [`UIImageView`](#UIImageView) |  | 
 
-###<a name="UICollectionView">UICollectionView</a> 
+### <a name="UICollectionView">UICollectionView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsMultipleSelection | [`Boolean`](#Boolean) |  | 
 allowsSelection | [`Boolean`](#Boolean) |  | 
 *nested flow layout properties*  | *TODO* |  | 
 
-###<a name="UIControl">UIControl</a> 
+### <a name="UIControl">UIControl</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 contentHorizontalAlignment | [`Enum`](#Enum) | left, fill, right, center | 
@@ -365,13 +365,13 @@ enabled | [`Boolean`](#Boolean) |  |
 highlighted | [`Boolean`](#Boolean) |  | 
 selected | [`Boolean`](#Boolean) |  | 
 
-###<a name="UIImageView">UIImageView</a> 
+### <a name="UIImageView">UIImageView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 highlightedImage | [`UIImage`](#UIImage) |  | 
 image | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
 
-###<a name="UILabel">UILabel</a> 
+### <a name="UILabel">UILabel</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 adjustsFontSizeToFitWidth | [`Boolean`](#Boolean) |  | 
@@ -390,7 +390,7 @@ text | [`NSString`](#NSString) |  |
 textAlignment | [`Enum`](#Enum) | left, right, center | 
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 
-###<a name="UINavigationBar">UINavigationBar</a> 
+### <a name="UINavigationBar">UINavigationBar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backIndicatorImage | [`UIImage`](#UIImage) |  | 
@@ -405,7 +405,7 @@ shadowOffset | [`UIOffset`](#UIOffset) |  | [`UIControlState`](#ControlState)
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 translucent | [`Boolean`](#Boolean) |  | 
 
-###<a name="UIProgressView">UIProgressView</a> 
+### <a name="UIProgressView">UIProgressView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 progressImage | [`UIImage`](#UIImage) |  | 
@@ -414,7 +414,7 @@ progressViewStyle | [`Enum`](#Enum) | bar, default |
 trackImage | [`UIImage`](#UIImage) |  | 
 trackTintColor | [`UIColor`](#UIColor) |  | 
 
-###<a name="UIScrollView">UIScrollView</a> 
+### <a name="UIScrollView">UIScrollView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 alwaysBounceHorizontal | [`Boolean`](#Boolean) |  | 
@@ -439,7 +439,7 @@ scrollsToTop | [`Boolean`](#Boolean) |  |
 showsHorizontalScrollIndicator | [`Boolean`](#Boolean) |  | 
 showsVerticalScrollIndicator | [`Boolean`](#Boolean) |  | 
 
-###<a name="UISearchBar">UISearchBar</a> 
+### <a name="UISearchBar">UISearchBar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 autocapitalizationType | [`Boolean`](#Boolean) |  | 
@@ -472,7 +472,7 @@ spellCheckingType | [`Enum`](#Enum) | no, default, yes |
 text | [`NSString`](#NSString) |  | 
 translucent | [`Boolean`](#Boolean) |  | 
 
-###<a name="UISegmentedControl">UISegmentedControl</a> 
+### <a name="UISegmentedControl">UISegmentedControl</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 apportionsSegmentWidthsByContent | [`Boolean`](#Boolean) |  | 
@@ -484,7 +484,7 @@ shadowColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 shadowOffset | [`UIOffset`](#UIOffset) |  | [`UIControlState`](#ControlState)
 textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 
-###<a name="UISlider">UISlider</a> 
+### <a name="UISlider">UISlider</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 maximumTrackImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
@@ -496,7 +496,7 @@ minimumValueImage | [`UIImage`](#UIImage) |  |
 thumbImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState)
 thumbTintColor | [`UIColor`](#UIColor) |  | 
 
-###<a name="UIStepper">UIStepper</a> 
+### <a name="UIStepper">UIStepper</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 autorepeat | [`Boolean`](#Boolean) |  | 
@@ -510,7 +510,7 @@ minimumValue | [`Number`](#Number) |  |
 stepValue | [`Number`](#Number) |  | 
 wraps | [`Boolean`](#Boolean) |  | 
 
-###<a name="UISwitch">UISwitch</a> 
+### <a name="UISwitch">UISwitch</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 offImage | [`UIImage`](#UIImage) |  | 
@@ -518,7 +518,7 @@ onImage | [`UIImage`](#UIImage) |  |
 onTintColor | [`UIColor`](#UIColor) |  | 
 thumbTintColor | [`UIColor`](#UIColor) |  | 
 
-###<a name="UITabBar">UITabBar</a> 
+### <a name="UITabBar">UITabBar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
@@ -532,13 +532,13 @@ selectionIndicatorImage | [`UIImage`](#UIImage) |  |
 shadowImage | [`UIImage`](#UIImage) |  | [`UIBarMetrics`](#BarMetrics)
 translucent | [`Boolean`](#Boolean) |  | 
 
-###<a name="UITabBarItem">UITabBarItem</a> 
+### <a name="UITabBarItem">UITabBarItem</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 selectedImage | [`UIImage`](#UIImage) |  | 
 titlePositionAdjustment | [`UIOffset`](#UIOffset) |  | [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
 
-###<a name="UITableView">UITableView</a> 
+### <a name="UITableView">UITableView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsMultipleSelection | [`Boolean`](#Boolean) |  | 
@@ -561,7 +561,7 @@ separatorStyle | [`Enum`](#Enum) | none, singleLine, singleLineEtched |
 *tableHeaderView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 *tableFooterView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 
-###<a name="UITableViewCell">UITableViewCell</a> 
+### <a name="UITableViewCell">UITableViewCell</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 accessoryType | [`Enum`](#Enum) | none, detailButton, disclosureIndicator, disclosureButton, checkmark | 
@@ -583,7 +583,7 @@ showsReorderControl | [`Boolean`](#Boolean) |  |
 *selectedBackgroundView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 *textLabel* <sup>[*](#footnote-*)</sup> | [`UILabel`](#UILabel) |  | 
 
-###<a name="UITextField">UITextField</a> 
+### <a name="UITextField">UITextField</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 adjustsFontSizeToFitWidth | [`Boolean`](#Boolean) |  | 
@@ -611,7 +611,7 @@ textColor | [`UIColor`](#UIColor) |  | [`UIControlState`](#ControlState)
 *inputAccessoryView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 *inputView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 
-###<a name="UITextView">UITextView</a> 
+### <a name="UITextView">UITextView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsEditingTextAttributes | [`Boolean`](#Boolean) |  | 
@@ -637,7 +637,7 @@ textContainerInset | [`UIEdgeInsets`](#UIEdgeInsets) |  |
 *inputAccessoryView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 *inputView* <sup>[*](#footnote-*)</sup> | [`UIView`](#UIView) |  | 
 
-###<a name="UIToolbar">UIToolbar</a> 
+### <a name="UIToolbar">UIToolbar</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 backgroundImage | [`UIImage`](#UIImage) |  | [`UIControlState`](#ControlState), [`UIBarMetrics`](#BarMetrics), [`UIBarPosition`](#BarPosition)
@@ -646,7 +646,7 @@ barTintColor | [`UIColor`](#UIColor) |  |
 shadowImage | [`UIImage`](#UIImage) |  | [`UIBarPosition`](#BarPosition)
 translucent | [`Boolean`](#Boolean) |  | 
 
-###<a name="UIWebView">UIWebView</a> 
+### <a name="UIWebView">UIWebView</a> 
 Class | Type | Enum values | Parameter values 
 --- | --- | --- | ---
 allowsInlineMediaPlayback | [`Boolean`](#Boolean) |  | 
