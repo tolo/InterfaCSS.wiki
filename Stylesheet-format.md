@@ -109,7 +109,7 @@ Using the `@extend` keyword, you can reuse the styles in another declaration. Th
 }
 ```
 
-The `@extend` declaration will throw a warning if it is not declared as the first line preceding the `{`. 
+The `@extend` declaration will throw a warning if it is not declared as the first line following the `{`. 
 
 Example of an invalid declaration of the `@extend` keyword:
 
