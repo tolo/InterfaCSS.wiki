@@ -109,6 +109,24 @@ Using the `@extend` keyword, you can reuse the styles in another declaration. Th
 }
 ```
 
+The `@extend` declaration will throw a warning if it is not declared as the first line preceding the `{`. 
+
+Example of an invalid declaration of the `@extend` keyword:
+
+```css
+.roundedRed {
+    /* This is rounded but with a red background color. */
+    @extend .rounded;
+    backgroundColor: red;
+}
+```
+
+Will produce the warning message:
+
+```
+InterfaCSS: <ISSDefaultStyleSheetParser: 0x600003bccd10> - Warning! Unrecognized property line: '@extend .rounded;' - in declaration: .roundedRed
+```
+
 
 #### Comments
 
